@@ -4,6 +4,8 @@ Welcome to the ICP6 wiki!
 
 Created a new application in the brackets app for login and registration
 
+Home Page
+
 ![](https://github.com/Prathyushanomula/ICP6/blob/master/Documentation/WhatsApp%20Image%202018-02-24%20at%201.18.07%20AM.jpeg)
 
 ![](https://github.com/Prathyushanomula/ICP6/blob/master/Documentation/WhatsApp%20Image%202018-02-24%20at%201.24.41%20AM.jpeg)
